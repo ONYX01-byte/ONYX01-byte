@@ -21,12 +21,13 @@ I'm into a bunch of different media, especially indie games and animated shows. 
 ### 𖤐 INTERESTS
 
 - Murder Drones
-- SIGNalis
+- SIGNALIS
 - Yume Nikki
 - Adventure Time
 - BFDI
-- The Walten Files
-- ENA
+- Limbus Company
+- Lobotomy Corporation 
+- YTTD
 
 ### 𓆩♡𓆪 MUSIC
 
